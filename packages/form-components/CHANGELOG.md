@@ -1,5 +1,11 @@
 # @webmobix/form-components
 
+## 0.11.1
+
+### Patch Changes
+
+- Bump `dompurify` to `^3.5.1` to resolve Dependabot security advisories in the HTML sanitizer used by `docToHtml()`.
+
 ## 0.11.0
 
 ### Minor Changes
