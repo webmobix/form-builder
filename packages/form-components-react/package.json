@@ -29,11 +29,11 @@
     "prebuild": "npm run build --workspace @webmobix/form-components"
   },
   "dependencies": {
-    "@stencil/react-output-target": "^1.6.2",
+    "@stencil/react-output-target": "^1.8.2",
     "@webmobix/form-components": "workspace:*"
   },
   "devDependencies": {
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "typescript": "^7.0.2"
   },
   "peerDependencies": {

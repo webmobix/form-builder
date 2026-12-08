@@ -9,3 +9,11 @@ minimumReleaseAgeExclude:
   - jsdom@30.1.2
   - tr46@7.0.0
   - whatwg-url@17.2.0
+# Security pins for transitive dev-tooling dependencies pulled in by
+# vitest -> vite, which pnpm does not otherwise re-resolve to the newest
+# patch within range. Remove once the parents ship these versions.
+overrides:
+  vite@>=8.0.0 <9.0.0: ^8.1.7
+  postcss@>=8.0.0 <9.0.0: ^8.5.23
+  nanoid@>=3.0.0 <4.0.0: ^3.3.18
+  source-map-js@>=1.0.0 <2.0.0: ^1.2.2
